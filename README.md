@@ -18,8 +18,6 @@ I’m a Software Engineer, My experience spans product development and existing 
 - **WASA Sialkot** — Public-facing civic information platform. [View website](https://wasasialkot.netlify.app/)
 - **Tempus Rex** — Watch marketplace product and backend engineering assessment. [View product](https://tempusrextimeking.com/)
 
-These examples reflect my individual professional and independent experience; they are not a record of AMANRIC-delivered engagements.
-
 ---
 
 ### 🛠️ Languages, Frameworks & Tools
